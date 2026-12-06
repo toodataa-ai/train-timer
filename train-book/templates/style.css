@@ -118,6 +118,7 @@ table.spec rt { font-size: 3.8pt; }
 .car.gc { background: #f3e2b2; border-color: #a17a14; }
 .car.first-l { border-radius: 5mm 1mm 1mm 5mm; }
 .car.first-r { border-radius: 1mm 5mm 5mm 1mm; }
+.car.first-b { border-radius: 5mm; }
 .car .no { font-size: 8.6pt; font-weight: 900; line-height: 1.6; }
 .car .no rt { font-size: 4pt; }
 .car .ty { font-size: 6pt; font-weight: 700; color: #39443c; line-height: 1.2; white-space: nowrap; }

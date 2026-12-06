@@ -7,6 +7,7 @@
     {"no": "003", "slug": "doctor-yellow", "name": "ドクターイエロー 923形", "kana": "ドクターイエロー", "official": "923形 T4・T5編成", "company": "JR東海・JR西日本", "pdf": "003-doctor-yellow-923.pdf", "color": {"line": "#f2c400", "dark": "#1d4fa0", "deep": "#1d4fa0", "tint": "#fff8d9", "tint2": "#fdeea2"}},
     {"no": "004", "slug": "sobu", "name": "総武線 E231系500番台", "kana": "そうぶせん", "official": "E231系500番台", "company": "JR東日本", "pdf": "004-sobu-e231.pdf", "color": {"line": "#ffd400", "dark": "#8f6a00", "deep": "#735400", "tint": "#fff9de", "tint2": "#ffeda6"}},
     {"no": "005", "slug": "chuo", "name": "中央線 E233系0番台", "kana": "ちゅうおうせんかいそく", "official": "E233系0番台", "company": "JR東日本", "pdf": "005-chuo-e233.pdf", "color": {"line": "#f15a22", "dark": "#c2410e", "deep": "#a3360b", "tint": "#fdefe7", "tint2": "#fbd8c4"}},
-    {"no": "006", "slug": "joban", "name": "常磐線快速 E231系0番台", "kana": "じょうばんせん", "official": "E231系0番台", "company": "JR東日本", "pdf": "006-joban-e231.pdf", "color": {"line": "#00a77e", "dark": "#007a5c", "deep": "#00695a", "tint": "#e6f6f0", "tint2": "#c6eadb"}}
+    {"no": "006", "slug": "joban", "name": "常磐線快速 E231系0番台", "kana": "じょうばんせん", "official": "E231系0番台", "company": "JR東日本", "pdf": "006-joban-e231.pdf", "color": {"line": "#00a77e", "dark": "#007a5c", "deep": "#00695a", "tint": "#e6f6f0", "tint2": "#c6eadb"}},
+    {"no": "007", "slug": "toden", "name": "東京さくらトラム 8900形", "kana": "さくらトラム", "official": "都電荒川線 8900形", "company": "東京都交通局", "pdf": "007-toden-8900.pdf", "color": {"line": "#ee86a7", "dark": "#c2416c", "deep": "#a8325a", "tint": "#fdeef3", "tint2": "#f9d3e0"}}
   ]
 }

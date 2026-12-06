@@ -116,9 +116,10 @@ function formation(f) {
     const cls = ['car'];
     if (c.mt && c.mt.startsWith('M')) cls.push('m');
     if (c.kind) cls.push(c.kind);
-    if (c.nose) cls.push(c.nose === 'left' ? 'first-l' : 'first-r');
+    if (c.nose) cls.push(c.nose === 'left' ? 'first-l' : c.nose === 'both' ? 'first-b' : 'first-r');
+    const style = c.color ? ` style="background:${esc(c.color)}33;border-color:${esc(c.color)};border-top:2.2mm solid ${esc(c.color)}"` : '';
     const panta = c.panta ? `<div class="panta">${esc(c.panta)}</div>` : '';
-    return `<div class="${cls.join(' ')}">${panta}<div class="no">${rb(c.no)}</div><div class="ty">${esc(c.type || '')}</div><div class="mt">${esc(c.mt || '')}</div><div class="ex">${rb(c.ex || '')}</div></div>`;
+    return `<div class="${cls.join(' ')}"${style}>${panta}<div class="no">${rb(c.no)}</div><div class="ty">${esc(c.type || '')}</div><div class="mt">${esc(c.mt || '')}</div><div class="ex">${rb(c.ex || '')}</div></div>`;
   }).join('');
   return `<div class="formation">
     <h3><span><span class="n">04</span>${rb(f.title)}</span><span class="mt">${rb(f.mt || '')}</span></h3>
