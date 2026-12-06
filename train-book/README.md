@@ -1,0 +1,54 @@
+# こども鉄道図鑑（train-book）
+
+あそびタイマーの「📚 てつどうずかん を みる」から開く図鑑です。
+**図鑑の中身はPDF**（A4横・各2ページ・カラー・両面印刷は短辺とじ）。
+サイトはPDFを開くための入口です。
+
+| No. | 車両 | PDF |
+|---|---|---|
+| 001 | 山手線 E235系0番台 | `pdf/001-yamanote-e235.pdf` |
+| 002 | はやぶさ E5系 | `pdf/002-hayabusa-e5.pdf` |
+| 003 | ドクターイエロー 923形 T4・T5編成 | `pdf/003-doctor-yellow-923.pdf` |
+| 004 | 総武線（中央・総武線各駅停車）E231系500番台 | `pdf/004-sobu-e231.pdf` |
+| 005 | 中央線快速 E233系0番台 | `pdf/005-chuo-e233.pdf` |
+
+## フォルダ
+
+```
+index.html        一覧（カード。写真・ひらがな名・形式・「ずかんを みる」）※ scripts/site.mjs が生成
+viewer.html       1冊ずつの閲覧ページ（PDFで開く／保存／印刷、ページ画像）※ scripts/site.mjs が生成
+data/trains.json  図鑑の目録（番号・名前・PDFファイル名・ラインカラー）
+data/trains/*.json 各PDFの原稿（ふりがなは [漢字|よみ] で書く）
+templates/        PDFのHTMLテンプレート（page.mjs）とCSS（style.css）
+scripts/build.mjs PDFとページ画像を作る（Playwright Chromium・pdfinfo・pdftoppm を使用）
+scripts/site.mjs  index.html と viewer.html を作る
+pdf/              完成PDF
+previews/         完成PDFから作ったページ画像（150dpi）とサムネイル
+images/           実車写真（Wikimedia Commons。縮小済み。card.jpg は main.jpg を一覧用に縮小したもの）
+sources/photos.json 写真ごとの出典（ファイル名・URL・作者・ライセンス・撮影日・加工内容）
+```
+
+## 作り直しかた
+
+```
+cd train-book
+node scripts/build.mjs            # 5冊すべて（1冊だけなら: node scripts/build.mjs yamanote）
+node scripts/site.mjs
+cd .. && node --test tests/*.test.cjs
+```
+
+`build.mjs` は次を自動チェックし、問題があると止まります。
+- ふりがなのない漢字
+- 文字のはみ出し・ページ外への飛び出し
+- 路線図の駅名の重なり
+- 画像の読み込み失敗
+- PDFが2ページでない
+
+必要なもの：Node.js、Playwright（Chromium）、poppler-utils（pdfinfo / pdftoppm）、Noto Sans CJK JP フォント。
+
+## 内容のきまり
+
+- 路線図・編成図・文字はすべてプログラムで組版します（AI画像は使いません）。
+- 事実は公式発表・メーカー資料・Wikipediaとその出典で確かめ、各PDFの裏面に資料を記載しています。調査基準日は `data/trains.json` の `checkedAt` です。
+- 車両の最高速度（設計）と、路線での最高運転速度は分けて書きます。
+- 写真はライセンスを確認した実車写真だけを使い、PDFにクレジットを入れます。

@@ -1,0 +1,11 @@
+{
+  "series": "こども鉄道図鑑",
+  "checkedAt": "2026-12-06",
+  "trains": [
+    {"no": "001", "slug": "yamanote", "name": "山手線 E235系0番台", "kana": "やまのてせん", "official": "E235系0番台", "company": "JR東日本", "pdf": "001-yamanote-e235.pdf", "color": {"line": "#7fc342", "dark": "#4a8a1c", "deep": "#36690f", "tint": "#f0f6e6", "tint2": "#dcedc4"}},
+    {"no": "002", "slug": "hayabusa", "name": "はやぶさ E5系", "kana": "はやぶさ", "official": "E5系", "company": "JR東日本", "pdf": "002-hayabusa-e5.pdf", "color": {"line": "#2f9478", "dark": "#1d6b55", "deep": "#c42a73", "tint": "#eaf4f0", "tint2": "#d2eae1"}},
+    {"no": "003", "slug": "doctor-yellow", "name": "ドクターイエロー 923形", "kana": "ドクターイエロー", "official": "923形 T4・T5編成", "company": "JR東海・JR西日本", "pdf": "003-doctor-yellow-923.pdf", "color": {"line": "#f2c400", "dark": "#1d4fa0", "deep": "#1d4fa0", "tint": "#fff8d9", "tint2": "#fdeea2"}},
+    {"no": "004", "slug": "sobu", "name": "総武線 E231系500番台", "kana": "そうぶせん", "official": "E231系500番台", "company": "JR東日本", "pdf": "004-sobu-e231.pdf", "color": {"line": "#ffd400", "dark": "#8f6a00", "deep": "#735400", "tint": "#fff9de", "tint2": "#ffeda6"}},
+    {"no": "005", "slug": "chuo", "name": "中央線 E233系0番台", "kana": "ちゅうおうせんかいそく", "official": "E233系0番台", "company": "JR東日本", "pdf": "005-chuo-e233.pdf", "color": {"line": "#f15a22", "dark": "#c2410e", "deep": "#a3360b", "tint": "#fdefe7", "tint2": "#fbd8c4"}}
+  ]
+}

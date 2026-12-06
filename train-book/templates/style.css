@@ -1,0 +1,134 @@
+/* こども鉄道図鑑 共通スタイル（A4横・2ページ） */
+@page { size: 297mm 210mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 297mm; }
+body {
+  font-family: "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+  color: #26332a;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  font-feature-settings: "palt" 0;
+}
+.page {
+  position: relative; width: 297mm; height: 210mm; overflow: hidden;
+  padding: 5.5mm 8mm 4.5mm; display: flex; flex-direction: column;
+  page-break-after: always; break-after: page; background: #fff;
+}
+.page:last-child { page-break-after: auto; break-after: auto; }
+ruby { ruby-position: over; }
+rt { font-size: 0.5em; font-weight: 500; color: #4d5a50; letter-spacing: 0; line-height: 1; }
+.c { color: var(--line); }
+
+/* ヘッダー */
+.head { display: flex; align-items: flex-end; justify-content: space-between; padding-bottom: 1.6mm; border-bottom: 1.3mm solid var(--line); }
+.series { font-size: 9pt; font-weight: 700; color: var(--line-dark); letter-spacing: .06em; line-height: 1.9; }
+.series .no { margin-left: 3mm; }
+.title { font-size: 26pt; font-weight: 900; line-height: 1.25; color: #1e2a22; letter-spacing: .01em; }
+.title .sp { display: inline-block; width: 5mm; }
+.title rt { font-size: 9pt; font-weight: 700; color: var(--line-dark); }
+.badge { background: var(--line-dark); color: #fff; border-radius: 3mm; padding: 1.2mm 4mm; font-size: 12pt; font-weight: 800; text-align: center; line-height: 1.5; margin-bottom: 1.5mm; white-space: nowrap; }
+.badge rt { color: #fff; opacity: .9; }
+.badge small { display: block; font-size: 7.5pt; font-weight: 600; line-height: 1.2; }
+
+/* 表面 */
+.hero { position: relative; margin-top: 2.2mm; border-radius: 2.5mm; overflow: hidden; flex: 0 0 auto; background: #ddd; }
+.hero img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero .tag { position: absolute; left: 3mm; bottom: 3mm; background: rgba(255,255,255,.92); border-left: 2mm solid var(--line); border-radius: 1.5mm; padding: 1.2mm 3mm; font-size: 10pt; font-weight: 800; line-height: 1.45; max-width: 60%; }
+.hero .tag rt { font-size: 5pt; }
+.capline { display: flex; justify-content: space-between; gap: 4mm; font-size: 6.4pt; color: #5b665e; margin-top: 1mm; line-height: 1.3; }
+.capline .lc { font-weight: 700; color: var(--line-dark); white-space: nowrap; font-size: 7.5pt; }
+.facts { display: flex; gap: 1.6mm; margin-top: 1.6mm; }
+.fact { flex: 1 1 0; background: var(--tint); border-radius: 1.6mm; padding: .6mm 2mm .8mm; line-height: 1.25; }
+.fact .k { font-size: 6.8pt; font-weight: 700; color: var(--line-dark); line-height: 1.7; }
+.fact .k rt { font-size: 4.2pt; }
+.fact .v { font-size: 10.5pt; font-weight: 800; white-space: nowrap; }
+.fact .v small { font-size: 6.6pt; font-weight: 600; }
+.fact .v rt { font-size: 4.6pt; }
+.maphead { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 1.4mm; }
+.maphead h2 { font-size: 11pt; font-weight: 900; line-height: 1.6; }
+.maphead h2 rt { font-size: 5pt; }
+.maphead .sub { font-size: 7.2pt; font-weight: 700; color: var(--line-dark); line-height: 1.6; }
+.maphead .sub rt { font-size: 4.2pt; }
+.map { position: relative; flex: 1 1 auto; min-height: 0; }
+.foot { display: flex; justify-content: space-between; gap: 4mm; font-size: 6.3pt; color: #5b665e; line-height: 1.55; padding-top: .6mm; }
+.foot rt { font-size: 3.6pt; }
+
+/* 路線図共通 */
+.st { position: absolute; text-align: center; transform: translateX(-50%); white-space: nowrap; line-height: 1.05; }
+.st .nm { font-size: 8pt; font-weight: 800; display: block; line-height: 1.55; }
+.st .nm rt { font-size: 4.2pt; font-weight: 600; }
+.st .cd { font-size: 5.8pt; font-weight: 700; color: var(--line-dark); display: block; }
+.st.big .nm { font-size: 9pt; }
+.mapnote { position: absolute; font-size: 7.6pt; font-weight: 700; line-height: 1.55; }
+.mapnote rt { font-size: 4.2pt; }
+.mapnote .arr { color: var(--line-dark); }
+.mapnote small { display: block; font-size: 7pt; font-weight: 500; color: #3b463e; }
+.vst { position: absolute; transform: translateX(-50%); writing-mode: vertical-rl; text-orientation: upright; font-size: 7.8pt; font-weight: 800; line-height: 1; white-space: nowrap; letter-spacing: -.02em; }
+.vst rt { font-size: 4pt; font-weight: 600; letter-spacing: 0; }
+.vst.big { font-size: 8.6pt; }
+.vst.dim { color: #4f5a52; font-weight: 700; }
+.vcode { position: absolute; transform: translateX(-50%); font-size: 5.2pt; font-weight: 700; color: var(--line-dark); white-space: nowrap; }
+.band { position: absolute; height: 4.6mm; border-radius: .8mm; font-size: 5.8pt; font-weight: 800; color: #fff; text-align: center; line-height: 1; padding-top: 1.75mm; white-space: nowrap; overflow: hidden; }
+.band rt { color: #fff; font-size: 3.4pt; }
+.legend { position: absolute; font-size: 6.6pt; line-height: 1.5; color: #3b463e; }
+.legend rt { font-size: 3.8pt; }
+
+/* 裏面 */
+.stats { display: flex; gap: 2mm; margin-top: 2mm; }
+.stat { flex: 1 1 0; background: var(--tint); border-top: .9mm solid var(--line); padding: .8mm 3mm 1.2mm; }
+.stat .k { font-size: 7.5pt; font-weight: 700; color: var(--line-dark); line-height: 1.75; }
+.stat .k rt { font-size: 4.3pt; }
+.stat .v { font-size: 16pt; font-weight: 900; line-height: 1.25; white-space: nowrap; }
+.stat .v small { font-size: 7.5pt; font-weight: 600; margin-left: .8mm; }
+.stat .v rt { font-size: 5pt; }
+.cols { display: flex; gap: 2.4mm; margin-top: 2mm; flex: 1 1 0; min-height: 0; overflow: hidden; }
+.col { flex: 1 1 0; border: .35mm solid #c9d1c4; border-radius: 2mm; padding: 1.4mm 2.8mm 1.8mm; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.col h3 { font-size: 11.5pt; font-weight: 900; border-bottom: .35mm solid var(--line); line-height: 1.75; margin-bottom: .6mm; }
+.col h3 .n { color: var(--line-dark); margin-right: 2mm; }
+.col h3 rt { font-size: 5pt; }
+.col .body { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.col h4 { font-size: 8.6pt; font-weight: 800; line-height: 1.7; margin-top: .5mm; color: #1f2b23; }
+.col h4 rt { font-size: 4.3pt; }
+.col h4::before { content: ""; display: inline-block; width: 1.3mm; height: 3.2mm; background: var(--line); margin-right: 1.2mm; vertical-align: -0.5mm; border-radius: .3mm; }
+.col p { font-size: 7.6pt; line-height: 1.72; text-align: justify; }
+.col p rt { font-size: 3.9pt; }
+.col b { color: var(--line-deep); }
+table.spec { width: 100%; border-collapse: collapse; font-size: 7.3pt; }
+table.spec th, table.spec td { border-bottom: .25mm dotted #b8c2b4; padding: 0 .5mm; line-height: 1.7; vertical-align: bottom; text-align: left; }
+table.spec th { width: 33%; font-weight: 800; color: var(--line-dark); white-space: nowrap; }
+table.spec rt { font-size: 3.8pt; }
+.tl { font-size: 7.3pt; line-height: 1.66; }
+.tl div { display: flex; gap: 1.8mm; }
+.tl .d { flex: 0 0 15.5mm; font-weight: 800; color: var(--line-dark); white-space: nowrap; }
+.tl rt { font-size: 3.8pt; }
+.pics { display: flex; gap: 1.6mm; margin-top: 1.2mm; flex: 0 0 auto; }
+.pic { flex: 1 1 0; min-width: 0; }
+.pic img { display: block; width: 100%; height: 22mm; object-fit: cover; border-radius: 1mm; }
+.pic .cap { font-size: 6.2pt; font-weight: 700; text-align: center; line-height: 1.45; margin-top: .3mm; }
+.pic .cap rt { font-size: 3.5pt; }
+.pic .cr { font-size: 4.4pt; color: #6b756d; text-align: center; line-height: 1.2; }
+.formation { margin-top: 1.8mm; flex: 0 0 auto; }
+.formation h3 { font-size: 11.5pt; font-weight: 900; line-height: 1.75; display: flex; align-items: flex-end; gap: 3mm; }
+.formation h3 .n { color: var(--line-dark); margin-right: 2mm; }
+.formation h3 rt { font-size: 5pt; }
+.formation h3 .mt { font-size: 9pt; color: var(--line-dark); }
+.cars { display: flex; gap: 1mm; align-items: stretch; }
+.car { flex: 1 1 0; border: .35mm solid #8d978f; background: #eef1ec; text-align: center; padding: .3mm .4mm .6mm; position: relative; min-width: 0; }
+.car.m { background: var(--tint2); border-color: var(--line-dark); }
+.car.g { background: #dff0c9; border-color: #3d8a2f; }
+.car.gc { background: #f3e2b2; border-color: #a17a14; }
+.car.first-l { border-radius: 5mm 1mm 1mm 5mm; }
+.car.first-r { border-radius: 1mm 5mm 5mm 1mm; }
+.car .no { font-size: 8.6pt; font-weight: 900; line-height: 1.6; }
+.car .no rt { font-size: 4pt; }
+.car .ty { font-size: 6pt; font-weight: 700; color: #39443c; line-height: 1.2; white-space: nowrap; }
+.car .mt { font-size: 8.6pt; font-weight: 900; line-height: 1.25; }
+.car .ex { font-size: 5.8pt; font-weight: 700; color: var(--line-deep); line-height: 1.35; min-height: 2.4mm; }
+.car .ex rt { font-size: 3.3pt; }
+.car .panta { position: absolute; top: -2.7mm; left: 50%; transform: translateX(-50%); font-size: 6.4pt; color: #333; line-height: 1; letter-spacing: -.05em; }
+.car-gap { flex: 0 0 1.5mm; border-left: .6mm dashed #888; }
+.dir { display: flex; justify-content: space-between; font-size: 7pt; font-weight: 700; line-height: 1.6; margin-top: .4mm; }
+.dir rt { font-size: 3.8pt; }
+.dir .mid { color: #3b463e; font-weight: 600; }
+.formation .carsbox { padding-top: 2.6mm; }
+.bfoot { font-size: 5.4pt; line-height: 1.42; color: #4f5a52; border-top: .3mm solid #c9d1c4; margin-top: 1.4mm; padding-top: .7mm; }
+.bfoot b { color: #26332a; }
