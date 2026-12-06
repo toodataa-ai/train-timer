@@ -10,7 +10,9 @@
 ## サイト
 - リポジトリ: toodataa-ai/train-timer（main を GitHub Pages で公開。push 先は main）
 - 本番: https://toodataa-ai.github.io/train-timer/ ＝ `index.html`（**テスト版44の内容**。2026-11-28 に利用者の「本番OK」で反映。20路線）
-- テスト: https://toodataa-ai.github.io/train-timer/ride-preview.html?v=44 ＝ `ride-preview.html`（v44）
+- テスト: https://toodataa-ai.github.io/train-timer/ride-preview.html?v=45 ＝ `ride-preview.html`（v45）
+  - v45（2026-12-06、本番未反映・「本番OK」待ち）: 路線20 東京さくらトラム（都電荒川線）三ノ輪橋→早稲田（全30停留場 SA01〜SA30、1両、絵は8900形で帯の色は選ぶたびに4色から）。録音76文を追加済み（音声は本番と共通）。本番反映時は tests/train-timer.test.cjs の路線一覧に ['三ノ輪橋','早稲田'] を足し、voice-balance-preview.html も合わせる
+  - 「〜丁目」の停留場はカタカナだと「ヨンチョ／ウメ」と切れるので、fix-voice-reading.py の pron で チョウメ＝チョオメ とみなし辞書のアクセントを使う
 - 1ファイル構成（CSS/JSは埋め込み）。子ども向けの電車テーマの遊びタイマーで、操作は大人。
 
 ## 録音アナウンス（v25で全路線に。実機確認待ち）

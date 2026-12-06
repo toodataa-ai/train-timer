@@ -72,7 +72,9 @@ def set_accent(kana):
 syn = Synthesizer(Onnxruntime.load_once(filename=ort), OpenJtalk(dic))
 with VoiceModelFile.open(vvm) as model:
     syn.load_voice_model(model)
-def pron(kana): return re.sub(r"['/_、]", '', kana)
+# 「〜丁目」は画面の読み（チョウメ）と辞書の読み（チョオメ）が同じ音なので同じとみなす。
+# カタカナのままだと「ヨンチョ／ウメ」と途中で切れるため、辞書のアクセントを使えるようにする（さくらトラム）
+def pron(kana): return re.sub(r"['/_、]", '', kana).replace('チョウメ', 'チョオメ')
 kata = lambda s: ''.join(chr(ord(c) + 0x60) if 'ぁ' <= c <= 'ゖ' else c for c in s)
 # 漢字で渡しても読みが変わらない駅だけ、漢字に置き換えてアクセントを辞書に任せる
 KANJI, ALL = {}, set()
