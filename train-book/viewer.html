@@ -58,14 +58,11 @@ if (i < 0) {
   document.getElementById('kana').textContent = 'No.' + t.no + '　' + t.kana;
   document.getElementById('off').innerHTML = t.officialRuby;
   const prev = TRAINS[(i + TRAINS.length - 1) % TRAINS.length], next = TRAINS[(i + 1) % TRAINS.length];
-  const file = t.pdf.split('/').pop();
   main.innerHTML =
     '<div class="acts">' +
       '<a class="act" id="openPdf" href="' + t.pdf + '" target="_blank" rel="noopener">📖 PDFで ひらく</a>' +
-      '<a class="act sub" href="' + t.pdf + '" download="' + file + '">💾 ほぞんする</a>' +
-      '<a class="act sub" href="' + t.pdf + '" target="_blank" rel="noopener">🖨️ いんさつする</a>' +
     '</div>' +
-    '<p class="hint">おうちの方へ：PDFは A4よこ・2ページ（両面印刷は「短辺とじ」）。ひらいたPDFは指で拡大できます。iPhone・iPadではPDFを開いて共有ボタン（□↑）から「ファイルに保存」「プリント」ができます。</p>' +
+    '<p class="hint">おうちの方へ：PDFは A4よこ・2ページです。ひらいたPDFは指で拡大できます。</p>' +
     '<section class="page"><h2>1ページめ（おもて）</h2><a href="previews/' + t.slug + '-1.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-1.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 1ページめ"></a></section>' +
     '<section class="page"><h2>2ページめ（うら）</h2><a href="previews/' + t.slug + '-2.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-2.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 2ページめ" loading="lazy"></a></section>' +
     '<nav class="pager"><a class="btn" href="viewer.html?t=' + prev.slug + '">← ' + prev.kana + '</a><a class="btn" href="./">いちらん</a><a class="btn" href="viewer.html?t=' + next.slug + '">' + next.kana + ' →</a></nav>';

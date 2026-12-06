@@ -16,7 +16,7 @@
 
 ```
 index.html        一覧（カード。写真・ひらがな名・形式・「ずかんを みる」）※ scripts/site.mjs が生成
-viewer.html       1冊ずつの閲覧ページ（PDFで開く／保存／印刷、ページ画像）※ scripts/site.mjs が生成
+viewer.html       1冊ずつの閲覧ページ（PDFで開く、ページ画像）※ scripts/site.mjs が生成
 data/trains.json  図鑑の目録（番号・名前・PDFファイル名・ラインカラー）
 data/trains/*.json 各PDFの原稿（ふりがなは [漢字|よみ] で書く）
 templates/        PDFのHTMLテンプレート（page.mjs）とCSS（style.css）
