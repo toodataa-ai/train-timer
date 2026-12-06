@@ -691,5 +691,89 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "joban/main.jpg",
+  "train": "joban",
+  "file": "E231系0番台マト101編成.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:E231系0番台マト101編成.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/E231%E7%B3%BB0%E7%95%AA%E5%8F%B0%E3%83%9E%E3%83%88101%E7%B7%A8%E6%88%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "えぬはち",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2019-03-20",
+  "description": "常磐線を走行するE231系0番台マト101編成",
+  "originalSize": [
+   2022,
+   1348
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "joban/sub2.jpg",
+  "train": "joban",
+  "file": "Series-E231-0 Inside LED.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-E231-0_Inside_LED.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Series-E231-0_Inside_LED.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-04-03",
+  "description": "JR東日本・E231系0番台の旅客扉上部に設置されている、3色LED式の案内表示器",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "joban/sub3.jpg",
+  "train": "joban",
+  "file": "Shinagawa via ueno1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinagawa_via_ueno1.JPG",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Shinagawa_via_ueno1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Starbacks",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2015-06-18",
+  "description": "常磐快速E231系の品川行の表示（取手駅にて）。「上野経由品川」と表示される。",
+  "originalSize": [
+   3300,
+   912
+  ],
+  "stored": [
+   1100,
+   304
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "joban/sub4.jpg",
+  "train": "joban",
+  "file": "JR East E231-0 and E531.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JR_East_E231-0_and_E531.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/JR_East_E231-0_and_E531.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Alexandr3126",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2019-08-09",
+  "description": "E231-0 and E531 at Ueno Station",
+  "originalSize": [
+   4272,
+   2848
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
