@@ -11,6 +11,7 @@
 | 003 | ドクターイエロー 923形 T4・T5編成 | `pdf/003-doctor-yellow-923.pdf` |
 | 004 | 総武線（中央・総武線各駅停車）E231系500番台 | `pdf/004-sobu-e231.pdf` |
 | 005 | 中央線快速 E233系0番台 | `pdf/005-chuo-e233.pdf` |
+| 006 | 常磐線快速 E231系0番台 | `pdf/006-joban-e231.pdf` |
 
 ## フォルダ
 
@@ -32,7 +33,7 @@ sources/photos.json 写真ごとの出典（ファイル名・URL・作者・ラ
 
 ```
 cd train-book
-node scripts/build.mjs            # 5冊すべて（1冊だけなら: node scripts/build.mjs yamanote）
+node scripts/build.mjs            # 全冊（1冊だけなら: node scripts/build.mjs yamanote）
 node scripts/site.mjs
 cd .. && node --test tests/*.test.cjs
 ```
