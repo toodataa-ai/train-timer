@@ -775,5 +775,110 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toden/main.jpg",
+  "train": "toden",
+  "file": "Toei Type8900-8902.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toei_Type8900-8902.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Toei_Type8900-8902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-05-21",
+  "description": "都電荒川線（東京さくらトラム）の飛鳥山〜王子駅前間を走る8900形8902号",
+  "originalSize": [
+   3774,
+   2516
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toden/sub1.jpg",
+  "train": "toden",
+  "file": "都電荒川線8900形.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E9%9B%BB%E8%8D%92%E5%B7%9D%E7%B7%9A8900%E5%BD%A2.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E9%83%BD%E9%9B%BB%E8%8D%92%E5%B7%9D%E7%B7%9A8900%E5%BD%A2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "茶紅の後午",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2015-10-18",
+  "description": "都電荒川線8901号車、8902号車とマスコットキャラクター「とあらん」",
+  "originalSize": [
+   4928,
+   3264
+  ],
+  "stored": [
+   1100,
+   729
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toden/sub2.jpg",
+  "train": "toden",
+  "file": "Toei 8900 8903 Arakawa-shakomae 20160423.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Toei_8900_8903_Arakawa-shakomae_20160423.JPG",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Toei_8900_8903_Arakawa-shakomae_20160423.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "DAJF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2016-04-23",
+  "description": "荒川車庫前停留場に停車する早稲田行きの8900形8903号（ブルー）",
+  "originalSize": [
+   2769,
+   1558
+  ],
+  "stored": [
+   1100,
+   619
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toden/sub3.jpg",
+  "train": "toden",
+  "file": "Toei Type8900-8907.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toei_Type8900-8907.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Toei_Type8900-8907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-05-21",
+  "description": "飛鳥山〜王子駅前間を走る8900形8907号（イエロー）",
+  "originalSize": [
+   2651,
+   1767
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toden/sub4.jpg",
+  "train": "toden",
+  "file": "Toei 8900 series at Arakawa-nichōme Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Toei_8900_series_at_Arakawa-nich%C5%8Dme_Station.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/Toei_8900_series_at_Arakawa-nich%C5%8Dme_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Zvupt",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2021-02-20",
+  "description": "荒川二丁目停留場に停車する8900形（ローズピンク・8905号）",
+  "originalSize": [
+   4549,
+   3032
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
