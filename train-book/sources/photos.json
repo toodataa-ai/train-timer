@@ -880,5 +880,425 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "shonan/main.jpg",
+  "train": "shonan",
+  "file": "JRE E233-3000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JRE_E233-3000.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/JRE_E233-3000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Keihin Kawasaki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-09-11",
+  "description": "恵比寿駅に近づくE233系3000番台E-07編成",
+  "originalSize": [
+   4417,
+   2945
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "shonan/sub1.jpg",
+  "train": "shonan",
+  "file": "Yokosuka-Line E233 E217.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yokosuka-Line_E233_E217.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Yokosuka-Line_E233_E217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-06-13",
+  "description": "横須賀線鎌倉駅付近ですれちがうE233系3000番台U630編成（湘南新宿ライン直通・左）とE217系（右）",
+  "originalSize": [
+   3518,
+   2345
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "shonan/sub2.jpg",
+  "train": "shonan",
+  "file": "E233系3000番台宇都宮線グリーン車.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:E233%E7%B3%BB3000%E7%95%AA%E5%8F%B0%E5%AE%87%E9%83%BD%E5%AE%AE%E7%B7%9A%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E8%BB%8A.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/E233%E7%B3%BB3000%E7%95%AA%E5%8F%B0%E5%AE%87%E9%83%BD%E5%AE%AE%E7%B7%9A%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E8%BB%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "うゆゆ交通｜鉄道研究所",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2024-12-08",
+  "description": "E233系3000番台の2階建てグリーン車（サロE232-3023、宇都宮駅）",
+  "originalSize": [
+   4608,
+   2592
+  ],
+  "stored": [
+   1100,
+   619
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "shonan/sub3.jpg",
+  "train": "shonan",
+  "file": "JRE E233-3000 ShonanShinjuku.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JRE_E233-3000_ShonanShinjuku.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/JRE_E233-3000_ShonanShinjuku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Shokawasharyo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2015-04-13",
+  "description": "E233系3000番台の側面行き先表示（湘南新宿ライン・宇都宮線直通）",
+  "originalSize": [
+   1600,
+   1066
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "oda/main.jpg",
+  "train": "oda",
+  "file": "OER-Series5000-5451.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OER-Series5000-5451.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/41/OER-Series5000-5451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-11-24",
+  "description": "祖師ヶ谷大蔵駅を通過する快速急行藤沢行きの5000形5051×10",
+  "originalSize": [
+   3762,
+   2509
+  ],
+  "stored": [
+   1920,
+   1281
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "oda/sub1.jpg",
+  "train": "oda",
+  "file": "Odakyu5000 5063.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Odakyu5000_5063.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/62/Odakyu5000_5063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "高崎の鉄塊",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2025-05-02",
+  "description": "南新宿駅に入る5000形5063×10の急行新宿行き",
+  "originalSize": [
+   3008,
+   2000
+  ],
+  "stored": [
+   1100,
+   731
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "oda/sub2.jpg",
+  "train": "oda",
+  "file": "OER-Series5000 Inside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OER-Series5000_Inside.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/OER-Series5000_Inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-11-24",
+  "description": "5000形の車内",
+  "originalSize": [
+   3888,
+   2592
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "oda/sub3.jpg",
+  "train": "oda",
+  "file": "OER-Series5000 Front LED.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:OER-Series5000_Front_LED.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/OER-Series5000_Front_LED.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-11-24",
+  "description": "5000形の前面のフルカラーLED行き先表示（快速急行 小田原）",
+  "originalSize": [
+   5232,
+   3487
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "keio/main.jpg",
+  "train": "keio",
+  "file": "Keio-Series5000-5733.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Keio-Series5000-5733.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Keio-Series5000-5733.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-11-20",
+  "description": "北野〜長沼間を走る京王5000系5733編成",
+  "originalSize": [
+   3732,
+   2488
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "keio/sub1.jpg",
+  "train": "keio",
+  "file": "京王5000系 京王ライナー表示.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E7%8E%8B5000%E7%B3%BB_%E4%BA%AC%E7%8E%8B%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E8%A1%A8%E7%A4%BA.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E4%BA%AC%E7%8E%8B5000%E7%B3%BB_%E4%BA%AC%E7%8E%8B%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E8%A1%A8%E7%A4%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "JNR 201",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2019-09-01",
+  "description": "京王5000系のフルカラーLED表示（京王ライナー 橋本 全車指定席）",
+  "originalSize": [
+   2048,
+   1536
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "keio/sub2.jpg",
+  "train": "keio",
+  "file": "Keio 5000 series interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Keio_5000_series_interior.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Keio_5000_series_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Toshinori baba",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2018-02-25",
+  "description": "京王ライナー運転時のクロスシート状態の京王5000系車内",
+  "originalSize": [
+   4608,
+   3072
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "keio/sub3.jpg",
+  "train": "keio",
+  "file": "Keio 5000 series-electrical outlet 20180414.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Keio_5000_series-electrical_outlet_20180414.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Keio_5000_series-electrical_outlet_20180414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Rsa",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "date": "2018-04-14",
+  "description": "京王5000系の座席の電源コンセント",
+  "originalSize": [
+   2592,
+   1728
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ino/main.jpg",
+  "train": "ino",
+  "file": "Inokashira line Series1000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Inokashira_line_Series1000.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Inokashira_line_Series1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2020-06-08",
+  "description": "井の頭公園駅付近ですれちがう京王井の頭線1000系",
+  "originalSize": [
+   2803,
+   1869
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ino/sub1.jpg",
+  "train": "ino",
+  "file": "Keio Series 1000 1779F New Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Keio_Series_1000_1779F_New_Design.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Keio_Series_1000_1779F_New_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "高崎の鉄塊",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2026-05-31",
+  "description": "自動運転対応工事後の京王1000系1779F（レインボーの特別ラッピング、明大前〜永福町）",
+  "originalSize": [
+   2568,
+   1711
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ino/sub2.jpg",
+  "train": "ino",
+  "file": "1751 seinoukakuninshiunten.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1751_seinoukakuninshiunten.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/1751_seinoukakuninshiunten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "1762F",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2026-07-08",
+  "description": "自動運転対応工事後に性能確認試運転を行う京王1000系1751F（浜田山〜西永福）",
+  "originalSize": [
+   3240,
+   2160
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ino/sub3.jpg",
+  "train": "ino",
+  "file": "Inokashira-Line Series1000-1014 Inside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Inokashira-Line_Series1000-1014_Inside.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inokashira-Line_Series1000-1014_Inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2024-03-20",
+  "description": "京王井の頭線1000系の車内",
+  "originalSize": [
+   5471,
+   3647
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tama/main.jpg",
+  "train": "tama",
+  "file": "Tama-Toshi-Monorail Series1000-1111.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tama-Toshi-Monorail_Series1000-1111.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tama-Toshi-Monorail_Series1000-1111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-07-29",
+  "description": "立飛駅に入る多摩都市モノレール1000系1111編成（多摩センター行き）",
+  "originalSize": [
+   3789,
+   2526
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tama/sub1.jpg",
+  "train": "tama",
+  "file": "Tama-Toshi-Monorail Series1000-1107.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tama-Toshi-Monorail_Series1000-1107.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tama-Toshi-Monorail_Series1000-1107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-07-29",
+  "description": "立飛駅に入る多摩都市モノレール1000系1107編成（多摩動物公園のラッピング）",
+  "originalSize": [
+   3888,
+   2592
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tama/sub2.jpg",
+  "train": "tama",
+  "file": "Tokyo Tama Intercity Monorail 1000 Series 1106F set.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tama_Intercity_Monorail_1000_Series_1106F_set.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tokyo_Tama_Intercity_Monorail_1000_Series_1106F_set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "T. Hanami",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2022-04-10",
+  "description": "立川北〜高松間を走る多摩都市モノレール1000系1106編成",
+  "originalSize": [
+   3888,
+   2592
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tama/sub3.jpg",
+  "train": "tama",
+  "file": "Tama-Toshi-Monorail Series1000-1113 Inside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tama-Toshi-Monorail_Series1000-1113_Inside.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tama-Toshi-Monorail_Series1000-1113_Inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-07-29",
+  "description": "多摩都市モノレール1000系の車内（1113、ロングシート）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
