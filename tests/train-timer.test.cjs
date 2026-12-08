@@ -59,7 +59,7 @@ function makeApp({wakeLockRequest,fetchResponder} = {}) {
     if (!elements.has(id)) elements.set(id, new FakeElement());
     return elements.get(id);
   };
-  const buttons = Array.from({length: 21}, () => new FakeElement());
+  const buttons = Array.from({length: 23}, () => new FakeElement());
   const mediaElements = [], audioBlobs = [];
   let clock = 1_700_000_000_000;
   let nextTimerId = 1;
@@ -115,7 +115,7 @@ function makeApp({wakeLockRequest,fetchResponder} = {}) {
   return {run, el, advance: ms => { clock += ms; }, buttons, mediaElements, audioBlobs};
 }
 
-test('twenty-one routes include a full Tokyo-to-Tokyo Yamanote outer loop, Shinkansen, private railways and through services', () => {
+test('twenty-three routes include a full Tokyo-to-Tokyo Yamanote outer loop, Shinkansen, private railways and through services', () => {
   const {run,el,buttons} = makeApp();
   const routes = run('ROUTES.map(r => ({from:r.from,to:r.to,n:r.stations.length}))');
   assert.deepEqual(Array.from(routes, r => [r.from,r.to]), [
@@ -124,13 +124,15 @@ test('twenty-one routes include a full Tokyo-to-Tokyo Yamanote outer loop, Shink
     ['渋谷','吉祥寺'], ['新宿','箱根湯本'],
     ['博多','鹿児島中央'], ['武雄温泉','長崎'], ['東京','新潟'], ['東京','新庄'],
     ['新宿','小田原'], ['渋谷','元町・中華街'], ['渋谷','中央林間'], ['新宿','京王八王子'], ['大宮','新木場'],
-    ['三ノ輪橋','早稲田']
+    ['三ノ輪橋','早稲田'], ['大宮','逗子'], ['多摩センター','上北台']
   ]);
   assert.equal(routes[4].n, 26);
   assert.equal(routes[5].n, 10);
   assert.equal(routes[6].n, 31, '30 distinct Yamanote stations plus Tokyo again');
-  assert.equal(buttons.length, 21);
+  assert.equal(buttons.length, 23);
   assert.equal(routes[20].n, 30, 'Tokyo Sakura Tram: all 30 stops SA01-SA30');
+  assert.equal(routes[21].n, 19, 'Shonan-Shinjuku Line local: 19 stations JS24-JS06 (Saitama-Shintoshin has no platform)');
+  assert.equal(routes[22].n, 19, 'Tama Monorail: all 19 stations TT01-TT19');
   assert.equal(routes[7].n, 23);
   assert.equal(routes[8].n, 15);
   assert.equal(routes[9].n, 17, 'Inokashira local stops at all 17 stations');
