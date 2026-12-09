@@ -1,6 +1,6 @@
 {
   "series": "こども鉄道図鑑",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "trains": [
     {"no": "001", "slug": "yamanote", "name": "山手線 E235系0番台", "kana": "やまのてせん", "official": "E235系0番台", "company": "JR東日本", "pdf": "001-yamanote-e235.pdf", "color": {"line": "#7fc342", "dark": "#4a8a1c", "deep": "#36690f", "tint": "#f0f6e6", "tint2": "#dcedc4"}},
     {"no": "002", "slug": "hayabusa", "name": "はやぶさ E5系", "kana": "はやぶさ", "official": "E5系", "company": "JR東日本", "pdf": "002-hayabusa-e5.pdf", "color": {"line": "#2f9478", "dark": "#1d6b55", "deep": "#c42a73", "tint": "#eaf4f0", "tint2": "#d2eae1"}},
@@ -13,6 +13,9 @@
     {"no": "009", "slug": "oda", "name": "小田急線 5000形", "kana": "おだきゅうせん", "official": "小田急5000形（2代）", "company": "小田急電鉄", "pdf": "009-oda-5000.pdf", "color": {"line": "#004fc4", "dark": "#003a8f", "deep": "#002a6b", "tint": "#e8f0fb", "tint2": "#cfe0f6"}},
     {"no": "010", "slug": "keio", "name": "京王線 5000系", "kana": "けいおうせん", "official": "京王5000系（2代）", "company": "京王電鉄", "pdf": "010-keio-5000.pdf", "color": {"line": "#dd0077", "dark": "#a3005a", "deep": "#7a0044", "tint": "#fdeaf3", "tint2": "#f9cde2"}},
     {"no": "011", "slug": "ino", "name": "井の頭線 1000系", "kana": "いのかしらせん", "official": "京王1000系（2代）", "company": "京王電鉄", "pdf": "011-ino-1000.pdf", "color": {"line": "#2a3f9a", "dark": "#1c2b6e", "deep": "#141f52", "tint": "#eceefa", "tint2": "#d5daf2"}},
-    {"no": "012", "slug": "tama", "name": "多摩モノレール 1000系", "kana": "たまモノレール", "official": "多摩都市モノレール1000系", "company": "多摩都市モノレール", "pdf": "012-tama-1000.pdf", "color": {"line": "#ff6633", "dark": "#c94a1d", "deep": "#9e3a16", "tint": "#fff0ea", "tint2": "#ffd9c8"}}
+    {"no": "012", "slug": "tama", "name": "多摩モノレール 1000系", "kana": "たまモノレール", "official": "多摩都市モノレール1000系", "company": "多摩都市モノレール", "pdf": "012-tama-1000.pdf", "color": {"line": "#ff6633", "dark": "#c94a1d", "deep": "#9e3a16", "tint": "#fff0ea", "tint2": "#ffd9c8"}},
+    {"no": "013", "slug": "maru", "name": "丸ノ内線 2000系", "kana": "まるのうちせん", "official": "東京メトロ2000系", "company": "東京地下鉄（東京メトロ）", "pdf": "013-maru-2000.pdf", "color": {"line": "#f62e36", "dark": "#b8141f", "deep": "#8f0f18", "tint": "#fdecee", "tint2": "#fbd0d4"}},
+    {"no": "014", "slug": "gin", "name": "銀座線 1000系", "kana": "ぎんざせん", "official": "東京メトロ1000系", "company": "東京地下鉄（東京メトロ）", "pdf": "014-gin-1000.pdf", "color": {"line": "#ff9500", "dark": "#b86400", "deep": "#8a4b00", "tint": "#fff4e5", "tint2": "#ffe2bd"}},
+    {"no": "015", "slug": "ut", "name": "上野東京ライン E231系1000番台", "kana": "うえのとうきょうライン", "official": "E231系1000番台", "company": "JR東日本", "pdf": "015-ut-e231.pdf", "color": {"line": "#f68b1e", "dark": "#1d7a3a", "deep": "#14612c", "tint": "#fef1e4", "tint2": "#fbdcbc"}}
   ]
 }

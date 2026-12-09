@@ -10,9 +10,9 @@ const book = path.join(root, 'train-book');
 const data = JSON.parse(fs.readFileSync(path.join(book, 'data/trains.json'), 'utf8'));
 const read = (p) => fs.readFileSync(path.join(book, p), 'utf8');
 
-test('図鑑は12車種', () => {
-  assert.equal(data.trains.length, 12);
-  assert.deepEqual(data.trains.map((t) => t.no), ['001', '002', '003', '004', '005', '006', '007', '008', '009', '010', '011', '012']);
+test('図鑑は15車種', () => {
+  assert.equal(data.trains.length, 15);
+  assert.deepEqual(data.trains.map((t) => t.no), ['001', '002', '003', '004', '005', '006', '007', '008', '009', '010', '011', '012', '013', '014', '015']);
 });
 
 for (const t of data.trains) {

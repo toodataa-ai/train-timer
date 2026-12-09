@@ -1300,5 +1300,257 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "maru/main.jpg",
+  "train": "maru",
+  "file": "Tokyo-Metro Series2000-2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Series2000-2026.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tokyo-Metro_Series2000-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-07-01",
+  "description": "後楽園駅に入る東京メトロ丸ノ内線2000系（池袋行き）",
+  "originalSize": [
+   3768,
+   2512
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "maru/sub1.jpg",
+  "train": "maru",
+  "file": "Tokyo Metro 2124F approaching Ochanomizu (20230806113312).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_2124F_approaching_Ochanomizu_(20230806113312).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tokyo_Metro_2124F_approaching_Ochanomizu_%2820230806113312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-08-06",
+  "description": "御茶ノ水駅付近で神田川沿いを走る丸ノ内線2000系",
+  "originalSize": [
+   5102,
+   3402
+  ],
+  "stored": [
+   1100,
+   734
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "maru/sub2.jpg",
+  "train": "maru",
+  "file": "Tokyo-Metro-Series2000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Series2000.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tokyo-Metro-Series2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2020-11-17",
+  "description": "四ツ谷駅ですれちがう丸ノ内線2000系",
+  "originalSize": [
+   3888,
+   2592
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "maru/sub3.jpg",
+  "train": "maru",
+  "file": "Tokyo-Metro Series2000-2118 Priority-seat-area.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Series2000-2118_Priority-seat-area.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tokyo-Metro_Series2000-2118_Priority-seat-area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-05-23",
+  "description": "丸ノ内線2000系の優先席・フリースペース・充電用コンセント",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "gin/main.jpg",
+  "train": "gin",
+  "file": "Ginza-Line-Series1031.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ginza-Line-Series1031.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ginza-Line-Series1031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-02-08",
+  "description": "渋谷〜表参道間を走る東京メトロ銀座線1000系（1031F）",
+  "originalSize": [
+   3492,
+   2333
+  ],
+  "stored": [
+   1920,
+   1283
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "gin/sub1.jpg",
+  "train": "gin",
+  "file": "Tokyo-Metro-Series1039.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Series1039.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tokyo-Metro-Series1039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-02-08",
+  "description": "表参道〜渋谷間を走る銀座線1000系1039編成（特別仕様車）",
+  "originalSize": [
+   3185,
+   2124
+  ],
+  "stored": [
+   1100,
+   734
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "gin/sub2.jpg",
+  "train": "gin",
+  "file": "Tokyo Metro 1000 series sc101 201203-10.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_1000_series_sc101_201203-10.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tokyo_Metro_1000_series_sc101_201203-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "PekePON",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "date": "2012-03-31",
+  "description": "銀座線1000系の台車",
+  "originalSize": [
+   3776,
+   2520
+  ],
+  "stored": [
+   1100,
+   734
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "gin/sub3.jpg",
+  "train": "gin",
+  "file": "Tokyo-Metro-Series1000-Limited-inside.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro-Series1000-Limited-inside.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tokyo-Metro-Series1000-Limited-inside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-02-23",
+  "description": "銀座線1000系特別仕様車（1139編成）の車内（浅草駅）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ut/main.jpg",
+  "train": "ut",
+  "file": "20230911 JR East E231-1000 S-24 passing through Hamamatsuchō Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230911_JR_East_E231-1000_S-24_passing_through_Hamamatsuch%C5%8D_Station.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/20230911_JR_East_E231-1000_S-24_passing_through_Hamamatsuch%C5%8D_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-09-11",
+  "description": "浜松町駅を通過するE231系1000番台S-24編成",
+  "originalSize": [
+   1800,
+   1200
+  ],
+  "stored": [
+   1280,
+   853
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ut/sub1.jpg",
+  "train": "ut",
+  "file": "E231系1000番台上野東京ライン.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:E231%E7%B3%BB1000%E7%95%AA%E5%8F%B0%E4%B8%8A%E9%87%8E%E6%9D%B1%E4%BA%AC%E3%83%A9%E3%82%A4%E3%83%B3.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/61/E231%E7%B3%BB1000%E7%95%AA%E5%8F%B0%E4%B8%8A%E9%87%8E%E6%9D%B1%E4%BA%AC%E3%83%A9%E3%82%A4%E3%83%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Mu0911",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2018-05-02",
+  "description": "上野東京ラインの表示を出したE231系1000番台",
+  "originalSize": [
+   4032,
+   3024
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ut/sub2.jpg",
+  "train": "ut",
+  "file": "E231 E233 coupling.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:E231_E233_coupling.JPG",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/E231_E233_coupling.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "E217",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2016-03-30",
+  "description": "E231系近郊タイプとE233系3000番台の連結部分（横浜駅）",
+  "originalSize": [
+   3877,
+   2186
+  ],
+  "stored": [
+   1100,
+   620
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "ut/sub3.jpg",
+  "train": "ut",
+  "file": "20230911 JR East E231-1000 U-35 entering Shinagawa Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20230911_JR_East_E231-1000_U-35_entering_Shinagawa_Station.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/20230911_JR_East_E231-1000_U-35_entering_Shinagawa_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-09-11",
+  "description": "品川駅に近づく上野東京ラインのE231系1000番台U-35編成",
+  "originalSize": [
+   1800,
+   1200
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
