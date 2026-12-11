@@ -1552,5 +1552,173 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "rk/main.jpg",
+  "train": "rk",
+  "file": "Rinkai Series71-000 71-401.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rinkai_Series71-000_71-401.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Rinkai_Series71-000_71-401.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2026-08-08",
+  "description": "東雲駅に入るりんかい線71-000形Z14編成（大崎行き各駅停車）",
+  "originalSize": [
+   2452,
+   1634
+  ],
+  "stored": [
+   1920,
+   1279
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "rk/sub1.jpg",
+  "train": "rk",
+  "file": "IMG 71-000 Z12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IMG_71-000_Z12.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/IMG_71-000_Z12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Taiga.sato",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2026-08-18",
+  "description": "埼京線に乗り入れる71-000形Z12編成",
+  "originalSize": [
+   4196,
+   2797
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "rk/sub2.jpg",
+  "train": "rk",
+  "file": "Rinkai Series71-000 71-209 Free-space.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rinkai_Series71-000_71-209_Free-space.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Rinkai_Series71-000_71-209_Free-space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2025-10-03",
+  "description": "71-000形のフリースペースと優先席（71-209）",
+  "originalSize": [
+   2695,
+   1797
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "rk/sub3.jpg",
+  "train": "rk",
+  "file": "りんかい71-000形モケット.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E3%82%8A%E3%82%93%E3%81%8B%E3%81%8471-000%E5%BD%A2%E3%83%A2%E3%82%B1%E3%83%83%E3%83%88.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/%E3%82%8A%E3%82%93%E3%81%8B%E3%81%8471-000%E5%BD%A2%E3%83%A2%E3%82%B1%E3%83%83%E3%83%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Odakyu1254",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2025-11-16",
+  "description": "71-000形の座席モケット",
+  "originalSize": [
+   4928,
+   3264
+  ],
+  "stored": [
+   1100,
+   729
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "sei/main.jpg",
+  "train": "sei",
+  "file": "Seibu-Series40000-40151.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu-Series40000-40151.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Seibu-Series40000-40151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-05-18",
+  "description": "中村橋〜富士見台を走る40000系40151編成（飯能行き急行）",
+  "originalSize": [
+   3721,
+   2481
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "sei/sub1.jpg",
+  "train": "sei",
+  "file": "Seibu railway 40000 Motomachi-Chūkagai station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu_railway_40000_Motomachi-Ch%C5%ABkagai_station.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Seibu_railway_40000_Motomachi-Ch%C5%ABkagai_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Toshinori baba",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-03-26",
+  "description": "元町・中華街駅に停車中の西武40000系",
+  "originalSize": [
+   4608,
+   3072
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "sei/sub2.jpg",
+  "train": "sei",
+  "file": "Seibu railway 40000 kei interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu_railway_40000_kei_interior.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/85/Seibu_railway_40000_kei_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Toshinori baba",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-03-26",
+  "description": "S-TRAINで西武秩父駅に着いた40000系の車内（クロスシート）",
+  "originalSize": [
+   4608,
+   3072
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "sei/sub3.jpg",
+  "train": "sei",
+  "file": "Seibu railway 40000 kei interior partner zone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu_railway_40000_kei_interior_partner_zone.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Seibu_railway_40000_kei_interior_partner_zone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Toshinori baba",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-03-26",
+  "description": "40102編成クハ40002のパートナーゾーン",
+  "originalSize": [
+   4608,
+   3072
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
