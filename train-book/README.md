@@ -30,6 +30,9 @@
 | 022 | のぞみ N700S | `pdf/022-nozomi-n700s.pdf` |
 | 023 | ひかり N700A | `pdf/023-hikari-n700a.pdf` |
 | 024 | こだま N700S | `pdf/024-kodama-n700s.pdf` |
+| 025 | こまち E6系 | `pdf/025-komachi-e6.pdf` |
+| 026 | かがやき E7系・W7系 | `pdf/026-kagayaki-e7.pdf` |
+| 027 | つばさ E8系 | `pdf/027-tsubasa-e8.pdf` |
 
 ## フォルダ
 

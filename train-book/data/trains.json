@@ -25,6 +25,9 @@
     {"no": "021", "slug": "dento", "name": "東急田園都市線 2020系", "kana": "とうきゅうでんえんとしせん", "official": "東急2020系", "company": "東急電鉄", "pdf": "021-dento-2020.pdf", "color": {"line": "#20a288", "dark": "#187a66", "deep": "#12594b", "tint": "#e9f6f3", "tint2": "#c7e8e1"}},
     {"no": "022", "slug": "nozomi", "name": "のぞみ N700S", "kana": "のぞみ", "official": "N700S", "company": "JR東海・JR西日本", "pdf": "022-nozomi-n700s.pdf", "color": {"line": "#e5a800", "dark": "#674c00", "deep": "#392a00", "tint": "#fcf6e6", "tint2": "#f8e9bf"}},
     {"no": "023", "slug": "hikari", "name": "ひかり N700A", "kana": "ひかり", "official": "N700A（N700系1000番台）", "company": "JR東海・JR西日本", "pdf": "023-hikari-n700a.pdf", "color": {"line": "#d7263d", "dark": "#a11c2e", "deep": "#761522", "tint": "#fbe9ec", "tint2": "#f5c9ce"}},
-    {"no": "024", "slug": "kodama", "name": "こだま N700S", "kana": "こだま", "official": "N700S", "company": "JR東海", "pdf": "024-kodama-n700s.pdf", "color": {"line": "#1f5fbf", "dark": "#17478f", "deep": "#113469", "tint": "#e9eff9", "tint2": "#c7d7ef"}}
+    {"no": "024", "slug": "kodama", "name": "こだま N700S", "kana": "こだま", "official": "N700S", "company": "JR東海", "pdf": "024-kodama-n700s.pdf", "color": {"line": "#1f5fbf", "dark": "#17478f", "deep": "#113469", "tint": "#e9eff9", "tint2": "#c7d7ef"}},
+    {"no": "025", "slug": "komachi", "name": "こまち E6系", "kana": "こまち", "official": "E6系", "company": "JR東日本", "pdf": "025-komachi-e6.pdf", "color": {"line": "#d61b2a", "dark": "#a01420", "deep": "#760f17", "tint": "#fbe8ea", "tint2": "#f6cbce"}},
+    {"no": "026", "slug": "kagayaki", "name": "かがやき E7系・W7系", "kana": "かがやき", "official": "E7系・W7系", "company": "JR東日本・JR西日本", "pdf": "026-kagayaki-e7.pdf", "color": {"line": "#0158e5", "dark": "#0142ac", "deep": "#01307e", "tint": "#e6eefc", "tint2": "#c5d9f9"}},
+    {"no": "027", "slug": "tsubasa", "name": "つばさ E8系", "kana": "つばさ", "official": "E8系", "company": "JR東日本", "pdf": "027-tsubasa-e8.pdf", "color": {"line": "#8e44ad", "dark": "#6a3382", "deep": "#4e255f", "tint": "#f4ecf7", "tint2": "#e5d4ec"}}
   ]
 }

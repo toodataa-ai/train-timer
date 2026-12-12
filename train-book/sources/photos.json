@@ -2308,5 +2308,257 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "komachi/main.jpg",
+  "train": "komachi",
+  "file": "E6 yariminai.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:E6_yariminai.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/E6_yariminai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Nee751",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2019-05-22",
+  "description": "田沢湖線を走るE6系こまち（羽後長野〜鑓見内）",
+  "originalSize": [
+   4257,
+   2838
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "komachi/sub1.jpg",
+  "train": "komachi",
+  "file": "新幹線E6, 角館-鶯野 (20190523a) (54560432601).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%B9%B9%E7%B7%9AE6,_%E8%A7%92%E9%A4%A8-%E9%B6%AF%E9%87%8E_(20190523a)_(54560432601).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E6%96%B0%E5%B9%B9%E7%B7%9AE6%2C_%E8%A7%92%E9%A4%A8-%E9%B6%AF%E9%87%8E_%2820190523a%29_%2854560432601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Takeshi Aida",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2019-05-23",
+  "description": "角館〜鶯野を走るE6系",
+  "originalSize": [
+   4699,
+   3133
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "komachi/sub2.jpg",
+  "train": "komachi",
+  "file": "Sunrise-E6 Ou-main-line.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise-E6_Ou-main-line.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Sunrise-E6_Ou-main-line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-04-02",
+  "description": "奥羽本線を走るE6系こまち（峰吉川〜羽後境）",
+  "originalSize": [
+   3698,
+   2471
+  ],
+  "stored": [
+   1100,
+   735
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "komachi/sub3.jpg",
+  "train": "komachi",
+  "file": "Shinkansen \"Komachi\" in the conventional line 2022-02-13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_%22Komachi%22_in_the_conventional_line_2022-02-13.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Shinkansen_%22Komachi%22_in_the_conventional_line_2022-02-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Sika_sen_be",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "date": "2022-02-13",
+  "description": "在来線区間を走るE6系こまち",
+  "originalSize": [
+   3410,
+   2258
+  ],
+  "stored": [
+   1100,
+   729
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kagayaki/main.jpg",
+  "train": "kagayaki",
+  "file": "Series-E7-F19.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-E7-F19.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Series-E7-F19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-02-10",
+  "description": "大宮駅に入るE7系F19編成",
+  "originalSize": [
+   3888,
+   2592
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kagayaki/sub1.jpg",
+  "train": "kagayaki",
+  "file": "SeriesE7-F19.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SeriesE7-F19.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/SeriesE7-F19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2020-08-25",
+  "description": "あさま614号 東京行（E7系F19編成）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kagayaki/sub2.jpg",
+  "train": "kagayaki",
+  "file": "Series-E7-F36 Hakutaka.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-E7-F36_Hakutaka.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Series-E7-F36_Hakutaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-05-02",
+  "description": "はくたか566号 東京行（E7系F36編成）",
+  "originalSize": [
+   2489,
+   1659
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kagayaki/sub3.jpg",
+  "train": "kagayaki",
+  "file": "Shinkansen kagayaki led.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_kagayaki_led.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shinkansen_kagayaki_led.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "切干大根",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2020-01-19",
+  "description": "かがやき508号 東京行の側面表示（LED）",
+  "originalSize": [
+   3456,
+   2304
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tsubasa/main.jpg",
+  "train": "tsubasa",
+  "file": "Series-E8 G7 Tsubasa-128.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-E8_G7_Tsubasa-128.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Series-E8_G7_Tsubasa-128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2026-10-18",
+  "description": "つばさ128号 東京行（E8系G7編成）",
+  "originalSize": [
+   2612,
+   1741
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tsubasa/sub1.jpg",
+  "train": "tsubasa",
+  "file": "JRE E8 YamagataLine NOYA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JRE_E8_YamagataLine_NOYA.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/eb/JRE_E8_YamagataLine_NOYA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Aktdt",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2024-06-24",
+  "description": "山形線かみのやま温泉駅のE8系",
+  "originalSize": [
+   2648,
+   1984
+  ],
+  "stored": [
+   1100,
+   824
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tsubasa/sub2.jpg",
+  "train": "tsubasa",
+  "file": "SeriesE3 SeriesE8 Shinjo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SeriesE3_SeriesE8_Shinjo.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/SeriesE3_SeriesE8_Shinjo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Gombe compose",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2025-02-17",
+  "description": "新庄駅に並ぶE3系とE8系",
+  "originalSize": [
+   4032,
+   2268
+  ],
+  "stored": [
+   1100,
+   619
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tsubasa/sub3.jpg",
+  "train": "tsubasa",
+  "file": "新幹線E8系20241116-P1059942.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%B9%B9%E7%B7%9AE8%E7%B3%BB20241116-P1059942.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/%E6%96%B0%E5%B9%B9%E7%B7%9AE8%E7%B3%BB20241116-P1059942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "くろふね",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "date": "2024-11-16",
+  "description": "E8系の先頭部",
+  "originalSize": [
+   1600,
+   1200
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
