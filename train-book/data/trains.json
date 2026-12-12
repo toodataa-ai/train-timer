@@ -22,6 +22,9 @@
     {"no": "018", "slug": "seis", "name": "西武新宿線 30000系", "kana": "せいぶしんじゅくせん", "official": "西武30000系", "company": "西武鉄道", "pdf": "018-seis-30000.pdf", "color": {"line": "#1d9a86", "dark": "#167464", "deep": "#10554a", "tint": "#e8f5f3", "tint2": "#c6e6e1"}},
     {"no": "019", "slug": "tozai", "name": "東西線 15000系", "kana": "とうざいせん", "official": "東京メトロ15000系", "company": "東京地下鉄（東京メトロ）", "pdf": "019-tozai-15000.pdf", "color": {"line": "#009bbf", "dark": "#00748f", "deep": "#005569", "tint": "#e6f5f9", "tint2": "#bfe6ef"}},
     {"no": "020", "slug": "toyoko", "name": "東急東横線 5050系", "kana": "とうきゅうとうよこせん", "official": "東急5050系", "company": "東急電鉄", "pdf": "020-toyoko-5050.pdf", "color": {"line": "#da0442", "dark": "#a40332", "deep": "#780224", "tint": "#fbe6ec", "tint2": "#f6c0d0"}},
-    {"no": "021", "slug": "dento", "name": "東急田園都市線 2020系", "kana": "とうきゅうでんえんとしせん", "official": "東急2020系", "company": "東急電鉄", "pdf": "021-dento-2020.pdf", "color": {"line": "#20a288", "dark": "#187a66", "deep": "#12594b", "tint": "#e9f6f3", "tint2": "#c7e8e1"}}
+    {"no": "021", "slug": "dento", "name": "東急田園都市線 2020系", "kana": "とうきゅうでんえんとしせん", "official": "東急2020系", "company": "東急電鉄", "pdf": "021-dento-2020.pdf", "color": {"line": "#20a288", "dark": "#187a66", "deep": "#12594b", "tint": "#e9f6f3", "tint2": "#c7e8e1"}},
+    {"no": "022", "slug": "nozomi", "name": "のぞみ N700S", "kana": "のぞみ", "official": "N700S", "company": "JR東海・JR西日本", "pdf": "022-nozomi-n700s.pdf", "color": {"line": "#e5a800", "dark": "#674c00", "deep": "#392a00", "tint": "#fcf6e6", "tint2": "#f8e9bf"}},
+    {"no": "023", "slug": "hikari", "name": "ひかり N700A", "kana": "ひかり", "official": "N700A（N700系1000番台）", "company": "JR東海・JR西日本", "pdf": "023-hikari-n700a.pdf", "color": {"line": "#d7263d", "dark": "#a11c2e", "deep": "#761522", "tint": "#fbe9ec", "tint2": "#f5c9ce"}},
+    {"no": "024", "slug": "kodama", "name": "こだま N700S", "kana": "こだま", "official": "N700S", "company": "JR東海", "pdf": "024-kodama-n700s.pdf", "color": {"line": "#1f5fbf", "dark": "#17478f", "deep": "#113469", "tint": "#e9eff9", "tint2": "#c7d7ef"}}
   ]
 }

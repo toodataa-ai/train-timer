@@ -2056,5 +2056,257 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "nozomi/main.jpg",
+  "train": "nozomi",
+  "file": "JR Series-N700S-J30 Nozomi-4.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JR_Series-N700S-J30_Nozomi-4.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/ef/JR_Series-N700S-J30_Nozomi-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-09-29",
+  "description": "山陽新幹線 岡山〜相生を走るN700S J30編成（のぞみ4号 東京行き）",
+  "originalSize": [
+   3794,
+   2529
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "nozomi/sub1.jpg",
+  "train": "nozomi",
+  "file": "Shinkansen N700S series photographed at Higashi-Tagonoura with Mount Fuji in the background, 10 April 2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background,_10_April_2023.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Shinkansen_N700S_series_photographed_at_Higashi-Tagonoura_with_Mount_Fuji_in_the_background%2C_10_April_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Takeshi Aida",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2023-04-10",
+  "description": "東田子の浦付近で富士山を背に走るN700S",
+  "originalSize": [
+   7366,
+   4911
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "nozomi/sub2.jpg",
+  "train": "nozomi",
+  "file": "N700S-J1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:N700S-J1.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/33/N700S-J1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2020-12-31",
+  "description": "小田原駅を通過するN700S J1編成",
+  "originalSize": [
+   3538,
+   2359
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "nozomi/sub3.jpg",
+  "train": "nozomi",
+  "file": "N700S J39 leaving Shinagawa (20230802060836).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:N700S_J39_leaving_Shinagawa_(20230802060836).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/N700S_J39_leaving_Shinagawa_%2820230802060836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2023-08-02",
+  "description": "品川駅を発車するN700S J39編成（のぞみ1号 博多行き）",
+  "originalSize": [
+   4677,
+   3118
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kodama/main.jpg",
+  "train": "kodama",
+  "file": "Series-N700S-J2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/88/Series-N700S-J2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-09-05",
+  "description": "東海道新幹線 浜松〜豊橋を走るN700S J2編成",
+  "originalSize": [
+   4816,
+   3214
+  ],
+  "stored": [
+   1920,
+   1281
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kodama/sub1.jpg",
+  "train": "kodama",
+  "file": "Tokaido-Shinkansen N700S Kikugawa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokaido-Shinkansen_N700S_Kikugawa.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tokaido-Shinkansen_N700S_Kikugawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2024-03-02",
+  "description": "静岡県菊川市の茶畑の中を走るN700S（静岡〜掛川間）",
+  "originalSize": [
+   3887,
+   2591
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kodama/sub2.jpg",
+  "train": "kodama",
+  "file": "Series-N700S 743-27 3-Seats.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-N700S_743-27_3-Seats.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Series-N700S_743-27_3-Seats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-09-28",
+  "description": "N700S普通車の3人がけの座席（743-27）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "kodama/sub3.jpg",
+  "train": "kodama",
+  "file": "Series-N700S 743-27 Seat socket.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Series-N700S_743-27_Seat_socket.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Series-N700S_743-27_Seat_socket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-09-28",
+  "description": "N700S普通車のひじかけのコンセント（743-27）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "hikari/main.jpg",
+  "train": "hikari",
+  "file": "新幹線N700A-G20, 米原駅 (20230403) (54560668008).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%B9%B9%E7%B7%9AN700A-G20,_%E7%B1%B3%E5%8E%9F%E9%A7%85_(20230403)_(54560668008).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E6%96%B0%E5%B9%B9%E7%B7%9AN700A-G20%2C_%E7%B1%B3%E5%8E%9F%E9%A7%85_%2820230403%29_%2854560668008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Takeshi Aida",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "date": "2023-04-03",
+  "description": "米原駅を通過するN700A（G20編成）",
+  "originalSize": [
+   7202,
+   4801
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "hikari/sub1.jpg",
+  "train": "hikari",
+  "file": "N700A G36.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:N700A_G36.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/N700A_G36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "神童那須川",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-05-05",
+  "description": "新横浜駅のN700A（G36編成）",
+  "originalSize": [
+   2048,
+   1536
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "hikari/sub2.jpg",
+  "train": "hikari",
+  "file": "G49-panta.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:G49-panta.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/G49-panta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Santetsu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2024-05-04",
+  "description": "G49編成の5号車パンタグラフ",
+  "originalSize": [
+   4896,
+   3672
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "hikari/sub3.jpg",
+  "train": "hikari",
+  "file": "N700A 02.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:N700A_02.JPG",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/74/N700A_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Asacyan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "date": "2013-02-08",
+  "description": "N700A（G2編成）の側面の「N700A」ロゴ（営業開始日）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
