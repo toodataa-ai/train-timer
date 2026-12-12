@@ -76,7 +76,7 @@ h2{font-size:24px;margin:4px 0 14px}
 </main>
 <footer>
 こども鉄道図鑑（A4横・各2ページのPDF）。調べた日：${esc(data.checkedAt)}。各PDFの裏面に資料と写真の出典を載せています。
-写真はWikimedia Commonsの自由ライセンス写真（作者・ライセンスは各PDFと <a href="sources/photos.json">sources/photos.json</a> に記載）。広告はありません。
+写真はWikimedia Commonsの自由ライセンス写真（作者・ライセンスは各PDFと <a href="credits.html">しゃしんの しゅってん（写真の出典）</a> に記載）。広告はありません。
 </footer>
 </body></html>
 `;
@@ -140,12 +140,33 @@ if (i < 0) {
     '<section class="page"><h2>1ページめ（おもて）</h2><a href="previews/' + t.slug + '-1.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-1.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 1ページめ"></a></section>' +
     '<section class="page"><h2>2ページめ（うら）</h2><a href="previews/' + t.slug + '-2.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-2.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 2ページめ" loading="lazy"></a></section>' +
     '<nav class="pager"><a class="btn" href="viewer.html?t=' + prev.slug + '">← ' + prev.kana + '</a><a class="btn" href="./">いちらん</a><a class="btn" href="viewer.html?t=' + next.slug + '">' + next.kana + ' →</a></nav>';
-  document.getElementById('foot').textContent = 'ページの画像は完成したPDFから作ったものです。出典と写真のクレジットは2ページめの下にあります。';
+  document.getElementById('foot').innerHTML = 'ページの画像は完成したPDFから作ったものです。出典と写真のクレジットは2ページめの下にあります。<br><a href="credits.html#' + t.slug + '">写真の出典（ライセンスへのリンク）</a>';
 }
 </script>
 </body></html>
 `;
 
+const photos = JSON.parse(readFileSync(join(ROOT, 'sources/photos.json'), 'utf8'));
+const photoItem = (p) => `<li><a href="${esc(p.page)}">${esc(p.file)}</a><br>作者：${esc(p.author)}／ライセンス：${p.licenseUrl ? `<a href="${esc(p.licenseUrl)}">${esc(p.license)}</a>` : esc(p.license)}<br>加工：${esc(p.modification)}</li>`;
+const credits = `<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写真の出典｜こども てつどうずかん</title>
+<style>${COMMON_CSS}
+main{max-width:800px;margin:auto;padding:16px}
+li{margin:0 0 14px;line-height:1.7;overflow-wrap:anywhere}
+</style></head>
+<body>
+<header class="top"><div class="in"><nav class="nav"><a class="btn" href="./">← ずかんの いちらん</a></nav><h1>写真の出典</h1></div></header>
+<main>
+<p>写真は Wikimedia Commons で公開されているものを、下の加工をして使っています。</p>
+${data.trains.map((t) => `<h2 id="${esc(t.slug)}">No.${esc(t.no)}　${esc(t.name)}</h2>
+<ul>${photos.filter((p) => p.train === t.slug).map(photoItem).join('\n')}</ul>`).join('\n')}
+</main>
+</body></html>
+`;
+
+writeFileSync(join(ROOT, 'credits.html'), credits);
 writeFileSync(join(ROOT, 'index.html'), index);
 writeFileSync(join(ROOT, 'viewer.html'), viewer);
-console.log('✓ index.html / viewer.html');
+console.log('✓ index.html / viewer.html / credits.html');

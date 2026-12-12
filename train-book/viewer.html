@@ -66,7 +66,7 @@ if (i < 0) {
     '<section class="page"><h2>1ページめ（おもて）</h2><a href="previews/' + t.slug + '-1.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-1.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 1ページめ"></a></section>' +
     '<section class="page"><h2>2ページめ（うら）</h2><a href="previews/' + t.slug + '-2.jpg" target="_blank" rel="noopener"><img src="previews/' + t.slug + '-2.jpg" width="1754" height="1240" alt="' + t.name + ' 図鑑 2ページめ" loading="lazy"></a></section>' +
     '<nav class="pager"><a class="btn" href="viewer.html?t=' + prev.slug + '">← ' + prev.kana + '</a><a class="btn" href="./">いちらん</a><a class="btn" href="viewer.html?t=' + next.slug + '">' + next.kana + ' →</a></nav>';
-  document.getElementById('foot').textContent = 'ページの画像は完成したPDFから作ったものです。出典と写真のクレジットは2ページめの下にあります。';
+  document.getElementById('foot').innerHTML = 'ページの画像は完成したPDFから作ったものです。出典と写真のクレジットは2ページめの下にあります。<br><a href="credits.html#' + t.slug + '">写真の出典（ライセンスへのリンク）</a>';
 }
 </script>
 </body></html>

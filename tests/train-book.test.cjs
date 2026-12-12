@@ -65,3 +65,10 @@ test('タイマーと図鑑を行き来できる', () => {
   assert.ok(read('viewer.html').includes('href="../"'));
   assert.ok(read('viewer.html').includes('href="./"'));
 });
+
+test('写真の出典ページに全写真の元ページがあり、一覧と閲覧ページから行ける', () => {
+  const credits = read('credits.html');
+  for (const p of JSON.parse(read('sources/photos.json'))) assert.ok(credits.includes(`href="${p.page.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"`), p.id);
+  assert.ok(read('index.html').includes('href="credits.html"'));
+  assert.ok(read('viewer.html').includes('href="credits.html#'));
+});
