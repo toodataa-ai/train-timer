@@ -14,5 +14,5 @@ test('古い図鑑のページは新しいURLへ移る', () => {
 });
 
 test('タイマーから図鑑への入口がある', () => {
-  assert.match(read('index.html'), /id="trainBookLink" href="\.\/train-book\/"/);
+  assert.match(read('index.html'), /id="trainBookLink" href="https:\/\/toodataa-ai\.github\.io\/kodomo-zukan\/"/);
 });
