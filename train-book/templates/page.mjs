@@ -93,7 +93,7 @@ function lineMap(m, h) {
       html += `<div class="vcode" style="left:${x}mm;top:${top}mm">${esc(s.c)}</div>`;
       top += 2.6;
     }
-    html += `<div class="vst${big ? ' big' : ''}${s.mark === 'pass' ? ' dim' : ''}" style="left:${x}mm;top:${top}mm">${rb(s.n)}</div>`;
+    html += `<div class="vst${big ? ' big' : ''}${s.mark === 'pass' ? ' dim' : ''}" style="left:${x}mm;top:${top}mm;${s.style || ''}">${rb(s.n)}</div>`;
   });
   (m.bands || []).forEach((b) => {
     const xa = xs[b.from], xb = xs[b.to];

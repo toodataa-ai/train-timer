@@ -1720,5 +1720,341 @@
    733
   ],
   "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "seis/main.jpg",
+  "train": "seis",
+  "file": "Seibu-Series30000-38815F.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu-Series30000-38815F.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Seibu-Series30000-38815F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-04-21",
+  "description": "西武新宿線 東伏見〜武蔵関を走る30000系（西武新宿行き各駅停車）",
+  "originalSize": [
+   3822,
+   2547
+  ],
+  "stored": [
+   1920,
+   1279
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "seis/sub1.jpg",
+  "train": "seis",
+  "file": "Seibu-Shinjuku-Line Series3000 Series2000.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu-Shinjuku-Line_Series3000_Series2000.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Seibu-Shinjuku-Line_Series3000_Series2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-05-30",
+  "description": "新所沢駅付近ですれちがう30000系と2000系",
+  "originalSize": [
+   3540,
+   2359
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "seis/sub2.jpg",
+  "train": "seis",
+  "file": "Seibu-Shinjuku-line Series30006 38806.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu-Shinjuku-line_Series30006_38806.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Seibu-Shinjuku-line_Series30006_38806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-07-23",
+  "description": "狭山市〜新狭山を発車する30000系30106編成（急行）と38106編成（各駅停車）",
+  "originalSize": [
+   3692,
+   2461
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "seis/sub3.jpg",
+  "train": "seis",
+  "file": "Seibu-38810.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seibu-38810.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Seibu-38810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "ITA-ATU",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "date": "2024-05-10",
+  "description": "小平駅の30000系",
+  "originalSize": [
+   2127,
+   1843
+  ],
+  "stored": [
+   1100,
+   953
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tozai/main.jpg",
+  "train": "tozai",
+  "file": "Tokyo-Metro Series15000-15013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Series15000-15013.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/30/Tokyo-Metro_Series15000-15013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-05-23",
+  "description": "南行徳駅に入る東西線15000系15113編成（中野行き各駅停車）",
+  "originalSize": [
+   3842,
+   2562
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tozai/sub1.jpg",
+  "train": "tozai",
+  "file": "Tokyo Metro Series 15000 15101F in Urayasu Station.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_Series_15000_15101F_in_Urayasu_Station.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tokyo_Metro_Series_15000_15101F_in_Urayasu_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Wikimizuki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-02-12",
+  "description": "浦安駅の15000系15101編成",
+  "originalSize": [
+   2293,
+   1720
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tozai/sub2.jpg",
+  "train": "tozai",
+  "file": "Tokyo-Metro Series15000 Inside Door.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo-Metro_Series15000_Inside_Door.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tokyo-Metro_Series15000_Inside_Door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-03-26",
+  "description": "15000系の1,800mm幅のワイドドア（車内から）",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "tozai/sub3.jpg",
+  "train": "tozai",
+  "file": "Tokyometro15000 LCDforpassenger 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyometro15000_LCDforpassenger_1.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Tokyometro15000_LCDforpassenger_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "e3uematsu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "date": "2010-10-08",
+  "description": "15000系の車内の液晶案内画面",
+  "originalSize": [
+   1500,
+   1125
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toyoko/main.jpg",
+  "train": "toyoko",
+  "file": "Tokyu-Series5878.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu-Series5878.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tokyu-Series5878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-03-14",
+  "description": "多摩川駅に入る東横線5050系5178編成（元町・中華街行き各駅停車）",
+  "originalSize": [
+   3840,
+   2560
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toyoko/sub1.jpg",
+  "train": "toyoko",
+  "file": "Tokyu5851 Daikanyama 121202.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu5851_Daikanyama_121202.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tokyu5851_Daikanyama_121202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Rsa",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "date": "2012-12-02",
+  "description": "代官山駅の5050系",
+  "originalSize": [
+   4200,
+   3130
+  ],
+  "stored": [
+   1100,
+   820
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toyoko/sub2.jpg",
+  "train": "toyoko",
+  "file": "Tokyu Saha5576 Sustina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu_Saha5576_Sustina.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Tokyu_Saha5576_Sustina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "E56-129",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "date": "2013-06-02",
+  "description": "5050系サハ5576（sustina）",
+  "originalSize": [
+   1920,
+   1440
+  ],
+  "stored": [
+   1100,
+   825
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "toyoko/sub3.jpg",
+  "train": "toyoko",
+  "file": "Tokyu Series5050-5157 LCD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu_Series5050-5157_LCD.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tokyu_Series5050-5157_LCD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2022-12-17",
+  "description": "5050系の車内の液晶案内画面",
+  "originalSize": [
+   5472,
+   3648
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "dento/main.jpg",
+  "train": "dento",
+  "file": "Tokyu 2020 series Den-en-toshi Line Tana Station 20190530.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu_2020_series_Den-en-toshi_Line_Tana_Station_20190530.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tokyu_2020_series_Den-en-toshi_Line_Tana_Station_20190530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Cfktj1596",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2019-05-30",
+  "description": "田奈駅の東急田園都市線2020系",
+  "originalSize": [
+   3872,
+   2582
+  ],
+  "stored": [
+   1920,
+   1280
+  ],
+  "modification": "縮小（長辺最大1920px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "dento/sub1.jpg",
+  "train": "dento",
+  "file": "Tokyu 2020 series set 2121 Jimmuji Station 20171128.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu_2020_series_set_2121_Jimmuji_Station_20171128.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/2/23/Tokyu_2020_series_set_2121_Jimmuji_Station_20171128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "DAJF",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2017-11-28",
+  "description": "総合車両製作所横浜事業所から運ばれる途中、京急神武寺駅のそばにとまる最初の2020系（2121編成）",
+  "originalSize": [
+   3496,
+   1979
+  ],
+  "stored": [
+   1100,
+   623
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "dento/sub2.jpg",
+  "train": "dento",
+  "file": "Tokyu-Series2020-2126F.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu-Series2020-2126F.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Tokyu-Series2020-2126F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "MaedaAkihiko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2021-04-12",
+  "description": "東武伊勢崎線 和戸〜東武動物公園を走る2020系2126編成（中央林間行き急行）",
+  "originalSize": [
+   3775,
+   2517
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
+ },
+ {
+  "id": "dento/sub3.jpg",
+  "train": "dento",
+  "file": "Tokyu 2020 kei display.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyu_2020_kei_display.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tokyu_2020_kei_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "author": "Toshinori baba",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "date": "2018-08-13",
+  "description": "2020系の窓の上のデジタルサイネージ（液晶画面）",
+  "originalSize": [
+   4608,
+   3072
+  ],
+  "stored": [
+   1100,
+   733
+  ],
+  "modification": "縮小（長辺最大1100px）・JPEG再圧縮。PDF内では枠に合わせてトリミング表示"
  }
 ]
