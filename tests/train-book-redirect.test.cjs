@@ -8,11 +8,11 @@ const read = (p) => fs.readFileSync(path.join(__dirname, '..', p), 'utf8');
 
 test('古い図鑑のページは新しいURLへ移る', () => {
   for (const [f, p] of [['index.html', ''], ['viewer.html', 'viewer.html'], ['credits.html', 'credits.html']]) {
-    assert.ok(read('train-book/' + f).includes("location.replace('https://toodataa-ai.github.io/kodomo-zukan/" + p + "' + location.search + location.hash)"), f);
+    assert.ok(read('train-book/' + f).includes("location.replace('https://kodomo-zukan-e4m.pages.dev/" + p + "' + location.search + location.hash)"), f);
   }
-  assert.ok(read('404.html').includes('https://toodataa-ai.github.io/kodomo-zukan/'));
+  assert.ok(read('404.html').includes('https://kodomo-zukan-e4m.pages.dev/'));
 });
 
 test('タイマーから図鑑への入口がある', () => {
-  assert.match(read('index.html'), /id="trainBookLink" href="https:\/\/toodataa-ai\.github\.io\/kodomo-zukan\/"/);
+  assert.match(read('index.html'), /id="trainBookLink" href="https:\/\/kodomo-zukan-e4m\.pages\.dev\/"/);
 });

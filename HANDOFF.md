@@ -1,6 +1,6 @@
 # 引継ぎ書：あそびタイマー🚃（2026-11-26 更新）
 
-**2026-12-13: こども鉄道図鑑は別リポジトリ toodataa-ai/kodomo-zukan（https://toodataa-ai.github.io/kodomo-zukan/ ）へ移した。** 図鑑の追加・修正はそちらで行う。ここの train-book/ と 404.html は古いURLからの転送だけ。以下の図鑑の記述は移す前の記録。
+**2026-12-13: こども鉄道図鑑は別リポジトリ toodataa-ai/kodomo-zukan（https://toodataa-ai.github.io/kodomo-zukan/ ）へ移した。**2026-12-18: 図鑑の公開URLは https://kodomo-zukan-e4m.pages.dev/ （Cloudflare Pages）に変わった。タイマーの図鑑ボタン・404.html・train-book/ の転送先もこちらに変更済み（利用者の本番OK）。**** 図鑑の追加・修正はそちらで行う。ここの train-book/ と 404.html は古いURLからの転送だけ。以下の図鑑の記述は移す前の記録。
 
 
 ## 利用者と進め方
