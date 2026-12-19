@@ -34,6 +34,7 @@ ACCENT = {'ミタカ': ('ミタカ', 0), 'キチジョウジ': ('_キチジョ�
           'ユウテンジ': ('ユウテンジ', 1),  # 利用者が聞き比べて選んだ「ユ↓ウテンジ」（最初が高い）
           'ミョウレンジ': ('ミョウレンジ', 1),  # 利用者が聞き比べて選んだ「ミョ↓ウレンジ」（最初が高い）
           'オオフナ': ('オオフナ', 0),  # 利用者が聞き比べて選んだ平らな「オオフナ」（2026-12-19）
+          'シンコウシンヅカ': ('シンコオシンズカ', 5),  # 庚申塚と同じ形「シンコーシ↓ンヅカ」（利用者が選択 2026-12-19）
           # v43 のみなとみらい線・埼京線: カタカナだと途中で切れる駅
           'バシャミチ': ('バシャミチ', 0), 'シンタカシマ': ('シンタカシマ', 4), 'トダコウエン': ('トダコオエン', 4),
           # v46 の多摩モノレール: カタカナだと「スナガワ／ナナバン」「イズミ／タイイクカン」と切れる駅。辞書の下がる位置のまま一つにつなぐ
@@ -99,6 +100,15 @@ def dict_kana(text):
     k = syn.create_audio_query(swap(text, use), 2).kana
     return k if pron(k) == pron(base) else base
 # 「今回の旅は、45分でした」の「45分」を一つのまとまりで読む（ヨ'ンジュウ/ゴ'フン → ヨンジュウゴ'フン）
+# 句の中だけ読みを差し替える（駅名の一部だけを変えたいとき）。利用者が聞き比べて選んだもの（2026-12-19）
+# 滝野川一丁目・西ヶ原四丁目: 名前はそのまま、「一丁目」「四丁目」は平らに
+PHRASE_FIX = [
+    ("タキノ'ガワ/イッチョ'オメオ", "タキノ'ガワ/イッチョオメオ'"), ("タキノ'ガワ/イッチョ'オメデ_ス", "タキノ'ガワ/イッチョオメデ'_ス"),
+    ("ニシガ'ハラ/ヨンチョ'オメオ", "ニシガ'ハラ/ヨンチョオメオ'"), ("ニシガ'ハラ/ヨンチョ'オメデ_ス", "ニシガ'ハラ/ヨンチョオメデ'_ス"),
+]
+def fix_phrases(kana):
+    for a, b in PHRASE_FIX: kana = kana.replace(a, b)
+    return kana
 def fix_minutes(kana):
     def one(m):
         num = m.group(1).replace("'", '').replace('/', '')  # 例: ヨンジュウゴフン
@@ -113,6 +123,7 @@ with tempfile.TemporaryDirectory() as tmp:
             for a, b in KANA_FIX[w]: kana = kana.replace(a, b)
         kana = set_accent(kana)
         kana = fix_minutes(kana)
+        kana = fix_phrases(kana)
         name = 'k' + hashlib.sha1(kana.encode()).hexdigest()[:11] + '.m4a'
         if name == old and (out / name).exists(): continue
         print(text, '|', kana, '|', name)
